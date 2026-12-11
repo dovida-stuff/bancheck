@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-10T14:56:26.284Z",
+  "generatedAt": "2026-12-11T09:53:25.419Z",
   "registers": {
     "acqsc": {
       "file": "aged-care-register.csv",
       "label": "ACQSC Aged Care Banning Register",
       "source": "https://www.agedcarequality.gov.au/sites/default/files/media/register-banning-orders-data-file.csv",
       "sourcePage": "https://www.agedcarequality.gov.au/providers/compliance-enforcement/banning-orders",
-      "rows": 646,
-      "bytes": 266809,
-      "sha256": "b641ed7c540f1a2a93e8980fa6c86eec2128689932c8d48b41e0fc4b6ed0566e",
-      "changedAt": "2026-12-09T12:10:57.185Z",
-      "checkedAt": "2026-12-10T14:56:26.284Z",
+      "rows": 647,
+      "bytes": 267244,
+      "sha256": "512d46d07fc2a6ea529f9ed4396b40acaf946da3c1f9cb3ee38129e3a2b63af2",
+      "changedAt": "2026-12-11T09:53:25.419Z",
+      "checkedAt": "2026-12-11T09:53:25.419Z",
       "lastFetch": {
-        "at": "2026-12-10T14:56:26.284Z",
+        "at": "2026-12-11T09:53:25.419Z",
         "outcome": "success"
       }
     },
@@ -25,9 +25,9 @@
       "bytes": 5808738,
       "sha256": "0857938d9d40d17d34d09d4aae8b43d9e93b1d5a0dc18656a451e6c9dabe2738",
       "changedAt": "2026-12-10T08:37:22.593Z",
-      "checkedAt": "2026-12-10T14:56:26.284Z",
+      "checkedAt": "2026-12-11T09:53:25.419Z",
       "lastFetch": {
-        "at": "2026-12-10T14:56:26.284Z",
+        "at": "2026-12-11T09:53:25.419Z",
         "outcome": "success"
       }
     }
