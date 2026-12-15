@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:50:14.977Z",
+  "generatedAt": "2026-12-15T19:55:34.761Z",
   "registers": {
     "acqsc": {
       "file": "aged-care-register.csv",
@@ -10,9 +10,9 @@
       "bytes": 267244,
       "sha256": "512d46d07fc2a6ea529f9ed4396b40acaf946da3c1f9cb3ee38129e3a2b63af2",
       "changedAt": "2026-12-11T09:53:25.419Z",
-      "checkedAt": "2026-12-15T14:50:14.977Z",
+      "checkedAt": "2026-12-15T19:55:34.761Z",
       "lastFetch": {
-        "at": "2026-12-15T14:50:14.977Z",
+        "at": "2026-12-15T19:55:34.761Z",
         "outcome": "success"
       }
     },
@@ -25,9 +25,9 @@
       "bytes": 5964154,
       "sha256": "7b69f4acc1044b18c2124a607262e249fcf7840607d5a04798294430eb8b7afd",
       "changedAt": "2026-12-15T14:50:14.977Z",
-      "checkedAt": "2026-12-15T14:50:14.977Z",
+      "checkedAt": "2026-12-15T19:55:34.761Z",
       "lastFetch": {
-        "at": "2026-12-15T14:50:14.977Z",
+        "at": "2026-12-15T19:55:34.761Z",
         "outcome": "success"
       }
     }
