@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:54:36.823Z",
+  "generatedAt": "2026-12-20T22:54:45.087Z",
   "registers": {
     "acqsc": {
       "file": "aged-care-register.csv",
@@ -10,9 +10,9 @@
       "bytes": 273206,
       "sha256": "7687c123afc2fa2ffa868fd30c4b32d6923a92bba672ac69f823880f276c4a27",
       "changedAt": "2026-12-18T06:02:55.161Z",
-      "checkedAt": "2026-12-20T05:54:36.823Z",
+      "checkedAt": "2026-12-20T22:54:45.087Z",
       "lastFetch": {
-        "at": "2026-12-20T05:54:36.823Z",
+        "at": "2026-12-20T22:54:45.087Z",
         "outcome": "success"
       }
     },
@@ -21,13 +21,13 @@
       "label": "NDIS Commission Compliance Actions (incl. Banning Orders)",
       "source": "https://www.ndiscommission.gov.au/about-us/compliance-and-enforcement/compliance-actions/search/download-csv",
       "sourcePage": "https://www.ndiscommission.gov.au/about-us/compliance-and-enforcement/compliance-actions/search",
-      "rows": 5500,
-      "bytes": 5918932,
-      "sha256": "de3e83906fe51ac56cd797c7e7486eaf64fdbc3bf656b8fa7d862c250a99adcf",
-      "changedAt": "2026-12-18T06:02:55.161Z",
-      "checkedAt": "2026-12-20T05:54:36.823Z",
+      "rows": 5523,
+      "bytes": 5954291,
+      "sha256": "faa23cbcd70cd2ce64261e87f5d3f2f762943d16f684ff98414f7c77b98ed5da",
+      "changedAt": "2026-12-20T22:54:45.087Z",
+      "checkedAt": "2026-12-20T22:54:45.087Z",
       "lastFetch": {
-        "at": "2026-12-20T05:54:36.823Z",
+        "at": "2026-12-20T22:54:45.087Z",
         "outcome": "success"
       }
     }
